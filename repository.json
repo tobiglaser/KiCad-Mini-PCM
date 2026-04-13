@@ -1,0 +1,18 @@
+{
+    "$schema": "https://go.kicad.org/pcm/schemas/v2#/definitions/Repository",
+    "maintainer": {
+        "contact": {
+            "web": "https://www.tobiglaser.de/",
+            "github": "https://github.com/tobiglaser"
+        },
+        "name": "Tobias Glaser"
+    },
+    "name": "Tobi's Nightly Builds",
+    "packages": {
+        "sha256": "shasumhere",
+        "update_time_utc": "utctimehere",
+        "update_timestamp": 1234567890,
+        "url": "https://tobiglaser.de/kicad-tests/packages.json"
+    },
+    "schema_version": 2
+}
